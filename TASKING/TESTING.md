@@ -1,0 +1,3 @@
+# Testing
+Testing and writing requirements in human language will be the single most important thing in getting AI-coding to work like you want and keeping it work the way you want after changing and updating it.
+Secondly the evaluation of the tests will be just as important; especially at the beginning of each entity/instance/agent/project, how something is evaluated to be adherent to the requirement definitions should be primarily done by human evaluation before the machine can learn from it. That is: finding out all assumptions that have been made and left out of the requirements by the initial writers, and any unforeseen side-effects that are possible etc.
