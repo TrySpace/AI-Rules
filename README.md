@@ -27,6 +27,7 @@ The primary goal of this document is to create a cross platform distributable ap
 - **Interpreter** - Singular central interpreter module that can be decorated with contexts from installed Agents & Plugins.
 - **Security Interpreter (SI)** - Works together with Interpreter ands handles security decisions.
 - **Context Handlers** - Tracked context modules of installed agents and plugins.
+- **Weaver** - Makes sure everthing stays cohesive.
 
 #### Periphery
 - **Agent** - An autonomous process that at the minimum has an an API to initiate or send a tick to. And can communicate with the other agents when they are allowed. (namespace like `agent.image-gen`, `agent.unity-controller` or `agent.asset`)
